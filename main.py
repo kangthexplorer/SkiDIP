@@ -10,9 +10,9 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-NEW_RAW_PATH    = "data/new data.csv"
-NEW_CLEAN_PATH  = "data/new cleaned_data.csv"
-PAST_RAW_PATH   = "data/past data.csv"
+NEW_RAW_PATH = "data/new data.csv"
+NEW_CLEAN_PATH = "data/new cleaned_data.csv"
+PAST_RAW_PATH = "data/past data.csv"
 PAST_CLEAN_PATH = "data/past cleaned data.csv"
 
 def extract_data(file_path):
